@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetCare.Entities", "PetCare.Entities\PetCare.Entities.csproj", "{76BD6900-78A3-4D4E-93A1-3F8712D3434A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetCare.DataAccess", "PetCare.DataAccess\PetCare.DataAccess.csproj", "{4B69383B-60D1-4E52-952E-8C6DD14D0D08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetCare.Business", "PetCare.Business\PetCare.Business.csproj", "{70E3D5D5-8F0C-4C51-9A9F-81017D3A1BB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetCare.WinForms", "PetCare.WinForms\PetCare.WinForms.csproj", "{ECF0D987-1D3F-4C27-8FE6-9E67C36BCE75}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76BD6900-78A3-4D4E-93A1-3F8712D3434A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76BD6900-78A3-4D4E-93A1-3F8712D3434A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76BD6900-78A3-4D4E-93A1-3F8712D3434A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76BD6900-78A3-4D4E-93A1-3F8712D3434A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B69383B-60D1-4E52-952E-8C6DD14D0D08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B69383B-60D1-4E52-952E-8C6DD14D0D08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B69383B-60D1-4E52-952E-8C6DD14D0D08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B69383B-60D1-4E52-952E-8C6DD14D0D08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70E3D5D5-8F0C-4C51-9A9F-81017D3A1BB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70E3D5D5-8F0C-4C51-9A9F-81017D3A1BB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70E3D5D5-8F0C-4C51-9A9F-81017D3A1BB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70E3D5D5-8F0C-4C51-9A9F-81017D3A1BB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECF0D987-1D3F-4C27-8FE6-9E67C36BCE75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECF0D987-1D3F-4C27-8FE6-9E67C36BCE75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECF0D987-1D3F-4C27-8FE6-9E67C36BCE75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECF0D987-1D3F-4C27-8FE6-9E67C36BCE75}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

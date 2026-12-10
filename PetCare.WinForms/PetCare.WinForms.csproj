@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PetCare.Entities\PetCare.Entities.csproj" />
+    <ProjectReference Include="..\PetCare.Business\PetCare.Business.csproj" />
+    <None Update="conexion.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Update="MainForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="MainForm.Designer.cs"><DependentUpon>MainForm.cs</DependentUpon></Compile>
+    <Compile Update="OwnersForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="OwnersForm.Designer.cs"><DependentUpon>OwnersForm.cs</DependentUpon></Compile>
+    <Compile Update="PetsForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="PetsForm.Designer.cs"><DependentUpon>PetsForm.cs</DependentUpon></Compile>
+    <Compile Update="VeterinariansForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="VeterinariansForm.Designer.cs"><DependentUpon>VeterinariansForm.cs</DependentUpon></Compile>
+    <Compile Update="ConsultationsForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="ConsultationsForm.Designer.cs"><DependentUpon>ConsultationsForm.cs</DependentUpon></Compile>
+  </ItemGroup>
+</Project>

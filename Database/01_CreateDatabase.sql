@@ -1,0 +1,5 @@
+IF DB_ID(N'PetCare') IS NULL
+BEGIN
+    CREATE DATABASE PetCare;
+END;
+GO
